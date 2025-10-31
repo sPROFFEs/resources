@@ -16,7 +16,9 @@ function showCertificates(certType) {
     }
     if (certType === 'ine') {
         certificateData = {
-            'images/INE_eJPT.png': 'https://certs.ine.com/1b352afe-b2f5-467b-aeff-856059b076ef#acc.9KQkGInY'
+            'images/INE_eJPT.png': 'https://certs.ine.com/1b352afe-b2f5-467b-aeff-856059b076ef#acc.9KQkGInY',
+            'images/INE_eWPT.png': 'https://certs.ine.com/9d10a908-67b8-4200-b575-77decbd60b9e#acc.CYQTU4K1'
+
         };
     }
     if (certType === 'google') {

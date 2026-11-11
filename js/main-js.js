@@ -1,7 +1,27 @@
 document.addEventListener('DOMContentLoaded', () => {
     const SUPPORTED_LANGS = ['en', 'es', 'de', 'fr'];
 
-    // 1. Language Resolution (URL ?lang= -> localStorage -> navigator -> 'en')
+    // 1. Theme (Dark default, persisted in localStorage)
+    const themeToggle = document.getElementById('themeToggle');
+    const savedTheme = localStorage.getItem('preferred-theme') || 'dark';
+    if (savedTheme === 'light') {
+        document.documentElement.setAttribute('data-theme', 'light');
+    }
+
+    if (themeToggle) {
+        themeToggle.addEventListener('click', () => {
+            const isLight = document.documentElement.getAttribute('data-theme') === 'light';
+            if (isLight) {
+                document.documentElement.removeAttribute('data-theme');
+                localStorage.setItem('preferred-theme', 'dark');
+            } else {
+                document.documentElement.setAttribute('data-theme', 'light');
+                localStorage.setItem('preferred-theme', 'light');
+            }
+        });
+    }
+
+    // 2. Language Resolution (URL ?lang= -> localStorage -> navigator -> 'en')
     function detectInitialLanguage() {
         const params = new URLSearchParams(window.location.search);
         const queryLang = (params.get('lang') || '').toLowerCase().slice(0, 2);
@@ -89,7 +109,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // 2. Mobile Menu Toggle
+    // 3. Mobile Menu Toggle
     const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
     const navLinks = document.querySelector('.nav-links');
 
@@ -118,24 +138,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 target.scrollIntoView({ behavior: 'smooth' });
                 closeMobileMenu();
             }
-        });
-    });
-
-    // 3. Interactive Hero Console Tabs
-    const consoleTabs = document.querySelectorAll('.console-tab');
-    const consolePanels = document.querySelectorAll('.console-panel');
-
-    consoleTabs.forEach((tab) => {
-        tab.addEventListener('click', () => {
-            const target = tab.dataset.tab;
-            consoleTabs.forEach((btn) => {
-                const active = btn.dataset.tab === target;
-                btn.classList.toggle('active', active);
-                btn.setAttribute('aria-selected', String(active));
-            });
-            consolePanels.forEach((panel) => {
-                panel.classList.toggle('active', panel.dataset.panel === target);
-            });
         });
     });
 
@@ -172,16 +174,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // 5. Cursor Spotlight Effect on Glass Cards
-    document.querySelectorAll('.spotlight-card').forEach((card) => {
-        card.addEventListener('mousemove', (e) => {
-            const rect = card.getBoundingClientRect();
-            card.style.setProperty('--mouse-x', `${e.clientX - rect.left}px`);
-            card.style.setProperty('--mouse-y', `${e.clientY - rect.top}px`);
-        }, { passive: true });
-    });
-
-    // 6. Scroll Reveal + Scroll Progress + Active Nav Highlight
+    // 5. Scroll Reveal + Scroll Progress + Active Nav Highlight
     const revealEls = document.querySelectorAll('.reveal');
     if ('IntersectionObserver' in window) {
         const revealObserver = new IntersectionObserver((entries, observer) => {
@@ -191,7 +184,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     observer.unobserve(entry.target);
                 }
             });
-        }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+        }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
 
         revealEls.forEach((el) => revealObserver.observe(el));
     } else {
@@ -222,7 +215,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         if (backToTop) {
-            backToTop.classList.toggle('visible', currentY > 520);
+            backToTop.classList.toggle('visible', currentY > 480);
         }
 
         let currentSection = '';
@@ -254,17 +247,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // 7. Profile Avatar Switcher
-    const switchBtn = document.querySelector('.switch-image-btn');
-    if (switchBtn) {
-        switchBtn.addEventListener('click', () => {
-            document.querySelectorAll('.profile-img').forEach((img) => {
-                img.classList.toggle('active');
-            });
-        });
-    }
-
-    // 8. Copy Email + Toast Notification
+    // 6. Copy Email + Toast Notification
     const copyEmailBtn = document.getElementById('copyEmailBtn');
     const toastEl = document.getElementById('toast');
     let toastTimer = null;
@@ -302,7 +285,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // 9. Footer Year & Initial Render
+    // 7. Footer Year & Initial Render
     const yearEl = document.getElementById('currentYear');
     if (yearEl) yearEl.textContent = new Date().getFullYear();
 

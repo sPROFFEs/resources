@@ -4,32 +4,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>pr0ff3 · Julio Moreno | AI &amp; Cybersecurity Engineering (Web &amp; Mobile)</title>
+    <title>Julio Moreno · AI Engineering &amp; Cybersecurity (Web &amp; Mobile)</title>
     <link rel="icon" type="image/x-icon" href="images/favicon.ico">
     <meta name="description"
-        content="Portfolio of Julio Moreno (pr0ff3): AI engineering, agentic workflows, web &amp; mobile cybersecurity (eJPT, eWPT), and open-source developer tools.">
+        content="Portfolio of Julio Moreno (pr0ff3): AI engineering, agentic developer tools, web &amp; mobile security (eJPT, eWPT), and open-source software.">
     <meta name="keywords"
-        content="AI engineering, cybersecurity, web security, mobile security, Android Kotlin, agentic AI, MCP, eJPT, eWPT, penetration testing, pr0ff3, sPROFFEs">
+        content="AI engineering, cybersecurity, web security, mobile security, Android Kotlin, MCP, eJPT, eWPT, penetration testing, Julio Moreno, pr0ff3, sPROFFEs">
     <meta name="author" content="Julio Moreno (pr0ff3)">
-    <meta name="theme-color" content="#06090f">
+    <meta name="theme-color" content="#09090b">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="pr0ff3 · Julio Moreno | AI &amp; Cybersecurity Engineering">
+    <meta property="og:title" content="Julio Moreno · AI Engineering &amp; Cybersecurity">
     <meta property="og:description"
-        content="AI developer workspaces, agentic LLM gateways, web security suites, and privacy-first Android &amp; self-hosted platforms.">
+        content="AI developer workspaces, OpenAI-compatible gateways, web auditing systems, and privacy-first Android software.">
     <meta property="og:url" content="https://github.com/sPROFFEs">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="pr0ff3 · Julio Moreno | AI &amp; Cybersecurity Engineering">
+    <meta name="twitter:title" content="Julio Moreno · AI Engineering &amp; Cybersecurity">
     <meta name="twitter:description"
-        content="AI developer workspaces, agentic LLM gateways, web security suites, and privacy-first Android &amp; self-hosted platforms.">
+        content="AI developer workspaces, OpenAI-compatible gateways, web auditing systems, and privacy-first Android software.">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
 </head>
@@ -41,16 +41,15 @@
     <nav class="navbar" aria-label="Primary navigation">
         <div class="nav-content">
             <a href="#home" class="nav-logo">
-                <span class="nav-logo-badge">&gt;_</span>
-                <span>pr0ff3</span>
-                <span class="nav-logo-dot" aria-hidden="true"></span>
+                <span>Julio Moreno</span>
+                <span class="nav-logo-handle">/ pr0ff3</span>
             </a>
 
             <div class="nav-links" id="navLinks">
                 <a href="#focus" class="nav-link" data-i18n="nav-focus">Expertise</a>
-                <a href="#about" class="nav-link" data-i18n="nav-about">About &amp; Stack</a>
                 <a href="#projects" class="nav-link" data-i18n="nav-projects">Projects</a>
-                <a href="#certifications" class="nav-link" data-i18n="nav-certifications">Certifications</a>
+                <a href="#about" class="nav-link" data-i18n="nav-about">About &amp; Stack</a>
+                <a href="#certifications" class="nav-link" data-i18n="nav-certifications">Credentials</a>
                 <a href="#contact" class="nav-link" data-i18n="nav-contact">Contact</a>
             </div>
 
@@ -58,8 +57,8 @@
                 <div class="lang-switcher" id="langSwitcher">
                     <button id="languageToggle" class="lang-btn" type="button" aria-haspopup="listbox"
                         aria-expanded="false" aria-label="Select language">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <circle cx="12" cy="12" r="10"></circle>
                             <line x1="2" y1="12" x2="22" y2="12"></line>
                             <path
@@ -67,8 +66,8 @@
                             </path>
                         </svg>
                         <span id="currentLang">EN</span>
-                        <svg class="lang-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <svg class="lang-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" aria-hidden="true">
                             <polyline points="6 9 12 15 18 9"></polyline>
                         </svg>
                     </button>
@@ -90,6 +89,19 @@
                     </div>
                 </div>
 
+                <button type="button" id="themeToggle" class="icon-btn" aria-label="Toggle color theme">
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4"></circle>
+                        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41">
+                        </path>
+                    </svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+
                 <button class="mobile-menu-btn" type="button" aria-label="Toggle menu" aria-expanded="false"
                     aria-controls="navLinks">
                     <span></span>
@@ -102,237 +114,102 @@
 
     <!-- Hero Section -->
     <section id="home" class="hero">
-        <div id="heroCanvasWrap" class="hero-canvas-wrap" aria-hidden="true"></div>
-        <div class="hero-vignette" aria-hidden="true"></div>
-
         <div class="container">
-            <div class="hero-grid">
-                <div>
-                    <div class="hero-eyebrow">
-                        <span class="hero-eyebrow-pulse" aria-hidden="true"></span>
-                        <span data-i18n="hero-badge">eJPT · eWPT · AI &amp; AppSec Engineering</span>
-                    </div>
+            <div class="hero-inner">
+                <p class="hero-kicker" data-i18n="hero-kicker">
+                    AI Engineering · Web &amp; Mobile Security · Spain
+                </p>
 
-                    <h1 class="hero-title">
-                        <span data-i18n="hero-title-1">AI Engineering &amp;</span><br>
-                        <span class="gradient-text" data-i18n="hero-title-2">Cybersecurity</span>
-                    </h1>
+                <h1 class="hero-title" data-i18n="hero-title">
+                    Building secure AI tooling, web auditing systems, and privacy-first mobile software.
+                </h1>
 
-                    <p class="hero-subtitle" data-i18n="hero-subtitle">
-                        Web Application Security · Mobile Systems · Agentic AI Tooling
-                    </p>
+                <p class="hero-description" data-i18n="hero-description">
+                    I design and engineer cross-platform AI developer workspaces, OpenAI-compatible gateways, web
+                    security utilities, and native Android platforms without telemetry or unnecessary complexity.
+                </p>
 
-                    <p class="hero-description" data-i18n="hero-description">
-                        I design and build AI developer workspaces, OpenAI-compatible agent gateways, offensive web
-                        auditing suites, and privacy-first Android &amp; self-hosted platforms.
-                    </p>
-
-                    <div class="hero-cta">
-                        <a href="#projects" class="btn btn-primary">
-                            <span data-i18n="hero-cta-projects">Explore Projects</span>
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                aria-hidden="true">
-                                <path d="M5 12h14M12 5l7 7-7 7"></path>
-                            </svg>
-                        </a>
-                        <a href="https://github.com/sPROFFEs" target="_blank" rel="noopener noreferrer"
-                            class="btn btn-secondary">
-                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                                <path
-                                    d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z">
-                                </path>
-                            </svg>
-                            <span>GitHub (@sPROFFEs)</span>
-                        </a>
-                        <a href="#contact" class="btn btn-secondary" data-i18n="hero-cta-contact">Get in Touch</a>
-                    </div>
-
-                    <div class="hero-kpis">
-                        <div class="kpi-item">
-                            <span class="kpi-value"><span class="accent" data-i18n="kpi-certs-val">eJPT ·
-                                    eWPT</span></span>
-                            <span class="kpi-label" data-i18n="kpi-certs-label">Offensive &amp; Web Certs</span>
-                        </div>
-                        <div class="kpi-item">
-                            <span class="kpi-value"><span class="accent" data-i18n="kpi-repos-val">15+</span></span>
-                            <span class="kpi-label" data-i18n="kpi-repos-label">Active Open-Source Tools</span>
-                        </div>
-                        <div class="kpi-item">
-                            <span class="kpi-value"><span class="accent" data-i18n="kpi-ctf-val">Top 2.3%</span></span>
-                            <span class="kpi-label" data-i18n="kpi-ctf-label">HTB Cyber Apocalypse (181/8130)</span>
-                        </div>
-                    </div>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">
+                        <span data-i18n="hero-cta-projects">View Selected Work</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            aria-hidden="true">
+                            <path d="M5 12h14M12 5l7 7-7 7"></path>
+                        </svg>
+                    </a>
+                    <a href="https://github.com/sPROFFEs" target="_blank" rel="noopener noreferrer"
+                        class="btn btn-secondary">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z">
+                            </path>
+                        </svg>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="#contact" class="btn btn-ghost" data-i18n="hero-cta-contact">Get in Touch</a>
                 </div>
 
-                <!-- Interactive Hero Console -->
-                <div class="hero-console" aria-label="Interactive engineering console">
-                    <div class="console-header">
-                        <div class="console-dots" aria-hidden="true">
-                            <span></span><span></span><span></span>
-                        </div>
-                        <span class="console-title">pr0ff3@sec-ai:~</span>
+                <div class="hero-metrics">
+                    <div class="metric-item">
+                        <span class="metric-label" data-i18n="kpi-certs-label">Certifications</span>
+                        <span class="metric-value" data-i18n="kpi-certs-val">INE eWPT · eJPT</span>
                     </div>
-
-                    <div class="console-tabs" role="tablist">
-                        <button type="button" class="console-tab active" data-tab="ai" role="tab" aria-selected="true"
-                            data-i18n="console-tab-ai">AI Agents</button>
-                        <button type="button" class="console-tab" data-tab="web" role="tab" aria-selected="false"
-                            data-i18n="console-tab-web">Web Security</button>
-                        <button type="button" class="console-tab" data-tab="mobile" role="tab" aria-selected="false"
-                            data-i18n="console-tab-mobile">Mobile &amp; Apps</button>
+                    <div class="metric-item">
+                        <span class="metric-label" data-i18n="kpi-repos-label">Open Source</span>
+                        <span class="metric-value" data-i18n="kpi-repos-val">15+ Active Repositories</span>
                     </div>
-
-                    <div class="console-body">
-                        <!-- AI Agents Panel -->
-                        <div class="console-panel active" data-panel="ai" role="tabpanel">
-                            <div>
-                                <div class="term-line">
-                                    <span class="term-prompt">$</span>
-                                    <span class="term-cmd"> praimate status --edition all --mcp</span>
-                                </div>
-                                <div class="term-line term-cyan">
-                                    [AI] <span data-i18n="console-ai-line1">Unified workspace for Claude Code, Codex,
-                                        OpenCode &amp; local LLMs</span>
-                                </div>
-                                <div class="term-line term-violet">
-                                    [SEC] <span data-i18n="console-ai-line2">MCP server routing + encrypted storage +
-                                        workspace confinement</span>
-                                </div>
-                                <div class="term-line term-ok">
-                                    [OK] <span data-i18n="console-ai-line3">Cross-platform: Linux, macOS, Windows &amp;
-                                        Android Server Client</span>
-                                </div>
-                            </div>
-                            <div class="console-metrics">
-                                <div class="console-metric">
-                                    <span class="console-metric-label" data-i18n="console-ai-m1-label">Flagship</span>
-                                    <span class="console-metric-val" data-i18n="console-ai-m1-val">PrAImate
-                                        v1.3.3</span>
-                                </div>
-                                <div class="console-metric">
-                                    <span class="console-metric-label" data-i18n="console-ai-m2-label">Proxies</span>
-                                    <span class="console-metric-val" data-i18n="console-ai-m2-val">m365proxy ·
-                                        GPT-webProxy</span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Web Security Panel -->
-                        <div class="console-panel" data-panel="web" role="tabpanel">
-                            <div>
-                                <div class="term-line">
-                                    <span class="term-prompt">$</span>
-                                    <span class="term-cmd"> greytab --proxy 127.0.0.1:8080 --audit</span>
-                                </div>
-                                <div class="term-line term-cyan">
-                                    [WEB] <span data-i18n="console-web-line1">Portable Chromium pentesting browser +
-                                        side-panel traffic analysis</span>
-                                </div>
-                                <div class="term-line term-violet">
-                                    [OSINT] <span data-i18n="console-web-line2">Visual OSINT studio indexing 7,944
-                                        verified Exploit-DB GHDB dorks</span>
-                                </div>
-                                <div class="term-line term-ok">
-                                    [CVE] <span data-i18n="console-web-line3">Go CPE/NVD vulnerability correlation with
-                                        ExploitDB enrichment</span>
-                                </div>
-                            </div>
-                            <div class="console-metrics">
-                                <div class="console-metric">
-                                    <span class="console-metric-label" data-i18n="console-web-m1-label">Web
-                                        Suite</span>
-                                    <span class="console-metric-val" data-i18n="console-web-m1-val">GreyTab ·
-                                        DorkQuery</span>
-                                </div>
-                                <div class="console-metric">
-                                    <span class="console-metric-label"
-                                        data-i18n="console-web-m2-label">Credential</span>
-                                    <span class="console-metric-val" data-i18n="console-web-m2-val">INE eWPT
-                                        Certified</span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Mobile & Apps Panel -->
-                        <div class="console-panel" data-panel="mobile" role="tabpanel">
-                            <div>
-                                <div class="term-line">
-                                    <span class="term-prompt">$</span>
-                                    <span class="term-cmd"> adb shell dumpsys package dev.vitreo.launcher</span>
-                                </div>
-                                <div class="term-line term-cyan">
-                                    [ANDROID] <span data-i18n="console-mob-line1">Android 12+ Kotlin launcher: zero
-                                        accounts, ads or telemetry</span>
-                                </div>
-                                <div class="term-line term-violet">
-                                    [SYNC] <span data-i18n="console-mob-line2">Unified Web + native Android clients for
-                                        Aoede &amp; StreamVault</span>
-                                </div>
-                                <div class="term-line term-ok">
-                                    [NET] <span data-i18n="console-mob-line3">WireGuard + nftables + Tor fail-closed
-                                        gateways for lab networks</span>
-                                </div>
-                            </div>
-                            <div class="console-metrics">
-                                <div class="console-metric">
-                                    <span class="console-metric-label" data-i18n="console-mob-m1-label">Mobile</span>
-                                    <span class="console-metric-val" data-i18n="console-mob-m1-val">Vitreo
-                                        v0.10.14</span>
-                                </div>
-                                <div class="console-metric">
-                                    <span class="console-metric-label"
-                                        data-i18n="console-mob-m2-label">Platforms</span>
-                                    <span class="console-metric-val" data-i18n="console-mob-m2-val">Aoede ·
-                                        StreamVault</span>
-                                </div>
-                            </div>
-                        </div>
+                    <div class="metric-item">
+                        <span class="metric-label" data-i18n="kpi-stack-label">Core Stack</span>
+                        <span class="metric-value" data-i18n="kpi-stack-val">Go · Python · JS · Kotlin</span>
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-label" data-i18n="kpi-ctf-label">CTF Ranking</span>
+                        <span class="metric-value" data-i18n="kpi-ctf-val">Top 2.3% (181 / 8,130)</span>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Core Focus Pillars -->
-    <section id="focus" class="section section-alt">
+    <!-- Core Expertise -->
+    <section id="focus" class="section section-subtle">
         <div class="container">
-            <div class="section-header centered reveal">
-                <span class="section-kicker" data-i18n="focus-kicker">Core Focus</span>
+            <div class="section-header reveal">
+                <span class="section-kicker" data-i18n="focus-kicker">Core Expertise</span>
                 <h2 class="section-title" data-i18n="focus-title">
-                    Built at the intersection of AI, Web &amp; Mobile Security
+                    AI engineering paired with Web &amp; Mobile security
                 </h2>
                 <p class="section-subtitle" data-i18n="focus-subtitle">
-                    From agentic developer workspaces and local LLM gateways to offensive web auditing tools and
-                    hardened mobile applications.
+                    Practical software architecture focused on safe AI execution, application security auditing, and
+                    clean cross-platform products.
                 </p>
             </div>
 
             <div class="pillars-grid">
-                <article class="spotlight-card pillar-card reveal">
+                <article class="card pillar-card reveal">
                     <div class="pillar-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
                             aria-hidden="true">
-                            <path d="M12 2a4 4 0 0 1 4 4v2h2a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2V6a4 4 0 0 1 4-4z">
-                            </path>
-                            <circle cx="9" cy="14" r="1"></circle>
-                            <circle cx="15" cy="14" r="1"></circle>
+                            <rect x="4" y="4" width="16" height="16" rx="3"></rect>
+                            <path d="M9 9h6v6H9z"></path>
+                            <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"></path>
                         </svg>
                     </div>
-                    <h3 data-i18n="pillar-ai-title">AI &amp; Agentic Engineering</h3>
+                    <h3 data-i18n="pillar-ai-title">AI &amp; Agentic Systems</h3>
                     <p data-i18n="pillar-ai-desc">
-                        Multi-CLI coding harnesses, Model Context Protocol (MCP) integrations, local LLM routing via
-                        Ollama, and OpenAI-compatible gateways with strict workspace sandboxing.
+                        Multi-CLI coding workspaces, Model Context Protocol (MCP) integrations, local LLM routing via
+                        Ollama, and OpenAI-compatible gateways with strict workspace confinement.
                     </p>
                     <div class="pillar-tags">
-                        <span class="chip chip-mint" data-i18n="pillar-ai-tag1">Multi-Agent CLI</span>
-                        <span class="chip" data-i18n="pillar-ai-tag2">MCP &amp; Local LLMs</span>
-                        <span class="chip" data-i18n="pillar-ai-tag3">Workspace Confinement</span>
+                        <span class="tag" data-i18n="pillar-ai-tag1">Multi-Agent CLI</span>
+                        <span class="tag" data-i18n="pillar-ai-tag2">MCP &amp; Local LLMs</span>
+                        <span class="tag" data-i18n="pillar-ai-tag3">Sandboxed Execution</span>
                     </div>
                 </article>
 
-                <article class="spotlight-card pillar-card reveal">
-                    <div class="pillar-icon cyan">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                <article class="card pillar-card reveal">
+                    <div class="pillar-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
                             aria-hidden="true">
                             <circle cx="12" cy="12" r="10"></circle>
                             <path d="M2 12h20"></path>
@@ -343,18 +220,18 @@
                     <h3 data-i18n="pillar-web-title">Web Security &amp; OSINT</h3>
                     <p data-i18n="pillar-web-desc">
                         eWPT-certified web application penetration testing, Chromium intercepting proxy tooling,
-                        large-scale GHDB dork research, and automated CVE/CPE triage.
+                        structured GHDB dork research, and automated CVE/CPE vulnerability triage.
                     </p>
                     <div class="pillar-tags">
-                        <span class="chip chip-cyan" data-i18n="pillar-web-tag1">Intercepting Proxy</span>
-                        <span class="chip" data-i18n="pillar-web-tag2">OSINT / GHDB</span>
-                        <span class="chip" data-i18n="pillar-web-tag3">CVE Intelligence</span>
+                        <span class="tag" data-i18n="pillar-web-tag1">Web AppSec</span>
+                        <span class="tag" data-i18n="pillar-web-tag2">OSINT / GHDB</span>
+                        <span class="tag" data-i18n="pillar-web-tag3">CVE Intelligence</span>
                     </div>
                 </article>
 
-                <article class="spotlight-card pillar-card reveal">
-                    <div class="pillar-icon violet">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                <article class="card pillar-card reveal">
+                    <div class="pillar-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
                             aria-hidden="true">
                             <rect x="7" y="2" width="10" height="20" rx="2"></rect>
                             <line x1="12" y1="18" x2="12.01" y2="18"></line>
@@ -362,239 +239,87 @@
                     </div>
                     <h3 data-i18n="pillar-mob-title">Mobile &amp; Self-Hosted Platforms</h3>
                     <p data-i18n="pillar-mob-desc">
-                        Native Android 12+ Kotlin interfaces without tracking or Google Play dependencies, paired with
-                        Dockerized FastAPI backends, federation, and isolated network gateways.
+                        Native Android 12+ Kotlin applications built with zero ads or tracking, alongside Dockerized
+                        FastAPI backends, opt-in federation, and isolated WireGuard network gateways.
                     </p>
                     <div class="pillar-tags">
-                        <span class="chip chip-violet" data-i18n="pillar-mob-tag1">Kotlin / Android</span>
-                        <span class="chip" data-i18n="pillar-mob-tag2">FastAPI &amp; Docker</span>
-                        <span class="chip" data-i18n="pillar-mob-tag3">Zero Telemetry</span>
+                        <span class="tag" data-i18n="pillar-mob-tag1">Kotlin / Android</span>
+                        <span class="tag" data-i18n="pillar-mob-tag2">FastAPI &amp; Docker</span>
+                        <span class="tag" data-i18n="pillar-mob-tag3">Zero Telemetry</span>
                     </div>
                 </article>
             </div>
         </div>
     </section>
 
-    <!-- About & Tech Stack -->
-    <section id="about" class="section">
-        <div class="container">
-            <div class="section-header reveal">
-                <span class="section-kicker" data-i18n="about-kicker">Profile &amp; Architecture</span>
-                <h2 class="section-title" data-i18n="about-title">About Me</h2>
-            </div>
-
-            <div class="about-layout">
-                <aside class="avatar-card reveal">
-                    <div class="avatar-frame">
-                        <img src="images/logo.png" alt="Julio Moreno (pr0ff3) Cyberpunk Avatar"
-                            class="profile-img active" loading="lazy">
-                        <img src="images/logo-alt.jpg" alt="Julio Moreno (pr0ff3) Pixel Avatar" class="profile-img"
-                            loading="lazy">
-                        <button type="button" class="switch-image-btn" aria-label="Switch avatar image">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                aria-hidden="true">
-                                <polyline points="23 4 23 10 17 10"></polyline>
-                                <polyline points="1 20 1 14 7 14"></polyline>
-                                <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
-                            </svg>
-                            <span data-i18n="about-switch-btn">Switch avatar</span>
-                        </button>
-                    </div>
-
-                    <div class="avatar-meta">
-                        <div class="avatar-name">
-                            <strong>Julio Moreno</strong>
-                            <span class="avatar-handle">@sPROFFEs</span>
-                        </div>
-                        <p class="avatar-role" data-i18n="about-role">AI &amp; Cybersecurity Engineer · Spain</p>
-                        <div class="avatar-badges">
-                            <span class="chip chip-mint">eJPT</span>
-                            <span class="chip chip-cyan">eWPT</span>
-                            <span class="chip chip-violet">AI / MCP</span>
-                        </div>
-                    </div>
-                </aside>
-
-                <div class="reveal">
-                    <p class="about-bio" data-i18n="about-bio">
-                        I am Julio Moreno (pr0ff3 / sdksdk), a cybersecurity evaluator and software engineer working
-                        across AI engineering, web and mobile security, developer tooling, and self-hosted
-                        infrastructure. Rather than stopping at isolated scripts, I build complete cross-platform
-                        products—from native Android apps and desktop harnesses to intercepting browsers and network
-                        gateways.
-                    </p>
-
-                    <div class="highlights-list">
-                        <div class="highlight-row">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                aria-hidden="true">
-                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-                            </svg>
-                            <span data-i18n="about-h1">
-                                Offensive &amp; Web Application Security certified (INE eJPT &amp; eWPT), focused on
-                                practical vulnerability discovery and secure architecture.
-                            </span>
-                        </div>
-                        <div class="highlight-row">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                aria-hidden="true">
-                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
-                            </svg>
-                            <span data-i18n="about-h2">
-                                Agentic AI workflows, local LLM routing, MCP tool protocols, and deterministic
-                                OpenAI-compatible proxies with strict permission boundaries.
-                            </span>
-                        </div>
-                        <div class="highlight-row">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                aria-hidden="true">
-                                <polyline points="16 18 22 12 16 6"></polyline>
-                                <polyline points="8 6 2 12 8 18"></polyline>
-                            </svg>
-                            <span data-i18n="about-h3">
-                                End-to-end engineering across Go, Python, JavaScript/TypeScript, C#/.NET, and Kotlin
-                                with privacy and self-hosting at the core.
-                            </span>
-                        </div>
-                    </div>
-
-                    <div class="stack-groups">
-                        <div class="stack-box">
-                            <h3 data-i18n="stack-langs">Languages &amp; UI</h3>
-                            <div class="stack-pills">
-                                <span class="stack-pill">Go</span>
-                                <span class="stack-pill"><img src="images/python-svgrepo-com.svg" alt=""
-                                        loading="lazy">Python</span>
-                                <span class="stack-pill"><img src="images/javascript-svgrepo-com.svg" alt=""
-                                        loading="lazy">JS / TS</span>
-                                <span class="stack-pill">Kotlin · Android</span>
-                                <span class="stack-pill">C# · Avalonia</span>
-                                <span class="stack-pill">Bash · C</span>
-                            </div>
-                        </div>
-
-                        <div class="stack-box">
-                            <h3 data-i18n="stack-ai">AI &amp; Agentic Stack</h3>
-                            <div class="stack-pills">
-                                <span class="stack-pill">MCP</span>
-                                <span class="stack-pill">Claude Code</span>
-                                <span class="stack-pill">Codex CLI</span>
-                                <span class="stack-pill">OpenCode</span>
-                                <span class="stack-pill">Ollama · Local LLMs</span>
-                                <span class="stack-pill">OpenAI-Compat APIs</span>
-                            </div>
-                        </div>
-
-                        <div class="stack-box">
-                            <h3 data-i18n="stack-sec">Security &amp; Infrastructure</h3>
-                            <div class="stack-pills">
-                                <span class="stack-pill"><img
-                                        src="images/burpsuite-security-software-svgrepo-com.svg" alt=""
-                                        loading="lazy">Burp Suite</span>
-                                <span class="stack-pill"><img src="images/kalilinux-svgrepo-com.svg" alt=""
-                                        loading="lazy">Kali Linux</span>
-                                <span class="stack-pill"><img src="images/linux-svgrepo-com.svg" alt=""
-                                        loading="lazy">Linux</span>
-                                <span class="stack-pill"><img src="images/windows-174-svgrepo-com.svg" alt=""
-                                        loading="lazy">Windows</span>
-                                <span class="stack-pill">Docker · FastAPI</span>
-                                <span class="stack-pill">WireGuard · nftables</span>
-                                <span class="stack-pill"><img src="images/proxmox-svgrepo-com.svg" alt=""
-                                        loading="lazy">Proxmox</span>
-                                <span class="stack-pill"><img src="images/microsoft365-admin-svgrepo-com.svg" alt=""
-                                        loading="lazy">Active Directory</span>
-                            </div>
-                        </div>
-
-                        <div class="stack-box">
-                            <h3 data-i18n="stack-standards">Standards &amp; CTF Arenas</h3>
-                            <div class="stack-pills">
-                                <a class="stack-pill clickable" href="https://owasp.org/" target="_blank"
-                                    rel="noopener noreferrer">OWASP Top 10 &amp; MASVS</a>
-                                <a class="stack-pill clickable" href="https://attack.mitre.org/" target="_blank"
-                                    rel="noopener noreferrer"><img src="images/mittre.ico" alt="" loading="lazy">MITRE
-                                    ATT&amp;CK</a>
-                                <a class="stack-pill clickable"
-                                    href="https://www.iso.org/obp/ui/en/#iso:std:iso-iec:27001:ed-3:v1:en"
-                                    target="_blank" rel="noopener noreferrer"><img src="images/iso.png" alt=""
-                                        loading="lazy">ISO/IEC 27001</a>
-                                <a class="stack-pill clickable"
-                                    href="https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final" target="_blank"
-                                    rel="noopener noreferrer"><img src="images/csfnist.svg" alt="" loading="lazy">NIST
-                                    SP 800-53</a>
-                                <a class="stack-pill clickable" href="https://secureframe.com/hub/soc-2/what-is-soc-2"
-                                    target="_blank" rel="noopener noreferrer"><img src="images/soc-svgrepo-com.svg"
-                                        alt="" loading="lazy">SOC 2</a>
-                                <a class="stack-pill clickable" href="https://app.hackthebox.com/profile/1792053"
-                                    target="_blank" rel="noopener noreferrer"><img
-                                        src="images/hack-the-box-svgrepo-com.svg" alt="" loading="lazy">HackTheBox</a>
-                                <a class="stack-pill clickable" href="https://tryhackme.com/r/p/SdkSdk" target="_blank"
-                                    rel="noopener noreferrer"><img src="images/tryhackme.png" alt=""
-                                        loading="lazy">TryHackMe</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- Projects Section -->
-    <section id="projects" class="section section-alt">
+    <section id="projects" class="section">
         <div class="container">
             <div class="section-header reveal">
-                <span class="section-kicker" data-i18n="projects-kicker">Synced with GitHub · @sPROFFEs</span>
-                <h2 class="section-title" data-i18n="projects-title">Engineering &amp; Security Projects</h2>
+                <span class="section-kicker" data-i18n="projects-kicker">Selected Work · GitHub @sPROFFEs</span>
+                <h2 class="section-title" data-i18n="projects-title">Projects</h2>
                 <p class="section-subtitle" data-i18n="projects-subtitle">
-                    Real open-source systems actively maintained across AI orchestration, web offensive security,
-                    mobile Android development, and network infrastructure.
+                    Open-source software actively maintained across AI orchestration, web security, mobile Android
+                    development, and systems infrastructure.
                 </p>
             </div>
 
-            <!-- Flagship Project Spotlight -->
-            <article class="spotlight-card flagship-card reveal">
+            <!-- Flagship Project -->
+            <article class="card flagship-card reveal">
                 <div>
-                    <div class="flagship-badge-row">
-                        <span class="flagship-badge">★ <span data-i18n="flagship-badge">Flagship
-                                Project</span></span>
-                        <span class="version-badge">v1.3.3 · Go</span>
+                    <div class="flagship-head">
+                        <img src="images/projects/praimate-icon.png" alt="PrAImate" class="flagship-icon"
+                            loading="lazy">
+                        <div>
+                            <div class="flagship-meta">
+                                <span class="flagship-label" data-i18n="flagship-badge">Flagship Project</span>
+                                <span class="tag">v1.3.3 · Go</span>
+                            </div>
+                            <h3 class="flagship-title" data-i18n="flagship-title">PrAImate</h3>
+                        </div>
                     </div>
 
-                    <h3 class="flagship-title" data-i18n="flagship-title">PrAImate</h3>
                     <p class="flagship-desc" data-i18n="flagship-desc">
-                        A unified AI development workspace in Go with Desktop, Server, and Android preview editions.
-                        Brings together Claude Code, OpenClaude, Codex CLI, OpenCode, and PrAImate CLI—a core-native
-                        runtime for self-configured OpenAI-compatible endpoints.
+                        A unified AI development workspace written in Go with Desktop, Server, and Android client
+                        editions. Unifies Claude Code, OpenClaude, Codex CLI, OpenCode, and PrAImate CLI—a native
+                        runtime for custom OpenAI-compatible endpoints.
                     </p>
 
                     <ul class="flagship-features">
-                        <li data-i18n="flagship-f1">Multi-CLI coding terminals, reusable agents &amp; YAML workflows
-                        </li>
-                        <li data-i18n="flagship-f2">PrAImate Studio (Code-OSS/VSCodium) &amp; Document Studio</li>
-                        <li data-i18n="flagship-f3">On-demand Skills via embedded MCP &amp; local/remote LLM routing
-                        </li>
-                        <li data-i18n="flagship-f4">Permission controls, encrypted storage &amp; Android server client
+                        <li data-i18n="flagship-f1">Multi-CLI coding terminals, reusable agents, and YAML workflows</li>
+                        <li data-i18n="flagship-f2">PrAImate Studio (Code-OSS / VSCodium) and Document Studio</li>
+                        <li data-i18n="flagship-f3">On-demand Skills via embedded MCP and local/remote LLM routing</li>
+                        <li data-i18n="flagship-f4">Permission controls, encrypted local storage, and Android client
                         </li>
                     </ul>
 
                     <div class="project-links" style="border-top: none; padding-top: 0;">
                         <a href="https://github.com/sPROFFEs/PrAImate" target="_blank" rel="noopener noreferrer"
-                            class="project-link live">
+                            class="btn btn-primary">
                             <span data-i18n="btn-github">GitHub</span> ↗
                         </a>
                         <a href="https://github.com/sPROFFEs/PrAImate/releases" target="_blank"
-                            rel="noopener noreferrer" class="project-link github">
+                            rel="noopener noreferrer" class="btn btn-secondary">
                             <span data-i18n="btn-releases">Releases</span> (v1.3.3)
                         </a>
                     </div>
                 </div>
 
-                <div class="flagship-visual">
-                    <img src="images/projects/praimate-icon.png" alt="PrAImate Mascot Icon" loading="lazy">
-                    <div class="flagship-editions">
-                        <span class="chip chip-mint" data-i18n="flagship-editions">Desktop · Server · Android
+                <div class="flagship-specs">
+                    <div class="spec-row">
+                        <span class="spec-key" data-i18n="flagship-spec-editions-k">Editions</span>
+                        <span class="spec-val" data-i18n="flagship-spec-editions-v">Desktop · Server · Android
                             Preview</span>
-                        <span class="chip">MCP · Ollama · YAML</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-key" data-i18n="flagship-spec-integrations-k">Integrations</span>
+                        <span class="spec-val" data-i18n="flagship-spec-integrations-v">Claude Code, Codex CLI,
+                            OpenCode, Ollama, MCP</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-key" data-i18n="flagship-spec-platforms-k">Platforms</span>
+                        <span class="spec-val" data-i18n="flagship-spec-platforms-v">Linux · macOS (Intel &amp; Apple
+                            Silicon) · Windows</span>
                     </div>
                 </div>
             </article>
@@ -619,14 +344,22 @@
             <!-- Main Projects Grid -->
             <div class="projects-grid">
                 <!-- 1. GreyTab -->
-                <article class="spotlight-card project-card reveal" data-category="web sec">
+                <article class="card project-card reveal" data-category="web sec">
                     <div class="project-media">
-                        <span class="project-domain-pill" data-i18n="proj-greytab-domain">Web Security</span>
-                        <span class="project-meta-badge">★ 2</span>
-                        <img src="images/projects/greytab-icon.png" alt="GreyTab icon" class="icon-center"
-                            loading="lazy">
+                        <div class="project-media-arch">
+                            <div class="arch-brand">
+                                <img src="images/projects/greytab-icon.png" alt="GreyTab" class="arch-icon"
+                                    loading="lazy">
+                                <span class="arch-category">ungoogled-chromium</span>
+                            </div>
+                            <div class="arch-flow" data-i18n="proj-greytab-flow">Side-Panel Extension · Intercepting Proxy · Real-Time HTTP Audit</div>
+                        </div>
                     </div>
                     <div class="project-body">
+                        <div class="project-meta-row">
+                            <span class="project-domain" data-i18n="proj-greytab-domain">Web Security</span>
+                            <span>★ 2</span>
+                        </div>
                         <div class="project-head">
                             <h3 class="project-title">GreyTab</h3>
                             <span class="project-lang">Python · JS</span>
@@ -637,54 +370,58 @@
                             extension.
                         </p>
                         <div class="project-tags">
-                            <span class="chip chip-cyan">Chromium</span>
-                            <span class="chip">Proxy</span>
-                            <span class="chip">Red Team</span>
+                            <span class="tag">Chromium</span>
+                            <span class="tag">Proxy</span>
+                            <span class="tag">AppSec</span>
                         </div>
                         <div class="project-links">
                             <a href="https://github.com/sPROFFEs/GreyTab" target="_blank" rel="noopener noreferrer"
-                                class="project-link github" data-i18n="btn-github">GitHub</a>
+                                class="project-link primary"><span data-i18n="btn-github">GitHub</span> ↗</a>
                         </div>
                     </div>
                 </article>
 
                 <!-- 2. DorkQuery -->
-                <article class="spotlight-card project-card reveal" data-category="web sec">
-                    <div class="project-media" style="background: #04070d;">
-                        <span class="project-domain-pill" data-i18n="proj-dorkquery-domain">Web / OSINT</span>
-                        <span class="project-meta-badge">★ 10</span>
-                        <img src="images/dorklabs.png" alt="DorkQuery logo" class="icon-center"
-                            style="width: 112px; height: 112px;" loading="lazy">
+                <article class="card project-card reveal" data-category="web sec">
+                    <div class="project-media">
+                        <div class="project-media-arch">
+                            <div class="arch-brand">
+                                <img src="images/dorklabs.png" alt="DorkQuery" class="arch-icon" loading="lazy">
+                                <span class="arch-category">OSINT Query Studio</span>
+                            </div>
+                            <div class="arch-flow" data-i18n="proj-dorkquery-flow">Visual Builder · 27+ Audit Presets · 7,944 GHDB Queries</div>
+                        </div>
                     </div>
                     <div class="project-body">
+                        <div class="project-meta-row">
+                            <span class="project-domain" data-i18n="proj-dorkquery-domain">Web / OSINT</span>
+                            <span>★ 10</span>
+                        </div>
                         <div class="project-head">
                             <h3 class="project-title">DorkQuery</h3>
                             <span class="project-lang">JavaScript</span>
                         </div>
                         <p class="project-desc" data-i18n="proj-dorkquery-desc">
-                            Visual OSINT &amp; Google Hacking studio with drag-and-drop operators, 27+ security audit
-                            presets, dork-string parser, and instant search across 7,944 verified Exploit-DB GHDB
-                            queries.
+                            Visual OSINT &amp; Google Hacking studio with drag-and-drop operators, 27+ audit presets,
+                            dork-string parser, and instant search across 7,944 verified Exploit-DB GHDB queries.
                         </p>
                         <div class="project-tags">
-                            <span class="chip chip-cyan">OSINT</span>
-                            <span class="chip">GHDB</span>
-                            <span class="chip">Web App</span>
+                            <span class="tag">OSINT</span>
+                            <span class="tag">GHDB</span>
+                            <span class="tag">Web App</span>
                         </div>
                         <div class="project-links">
                             <a href="https://github.com/sPROFFEs/DorkQuery" target="_blank" rel="noopener noreferrer"
-                                class="project-link github" data-i18n="btn-github">GitHub</a>
+                                class="project-link"><span data-i18n="btn-github">GitHub</span> ↗</a>
                             <a href="https://sproffes.github.io/DorkQuery/" target="_blank" rel="noopener noreferrer"
-                                class="project-link live" data-i18n="btn-live">Live App</a>
+                                class="project-link primary"><span data-i18n="btn-live">Live App</span> ↗</a>
                         </div>
                     </div>
                 </article>
 
                 <!-- 3. Vitreo Launcher -->
-                <article class="spotlight-card project-card reveal" data-category="mobile">
+                <article class="card project-card reveal" data-category="mobile">
                     <div class="project-media">
-                        <span class="project-domain-pill" data-i18n="proj-vitreo-domain">Mobile · Android</span>
-                        <span class="project-meta-badge">v0.10.14</span>
                         <div class="project-media-split">
                             <img src="images/projects/vitreo-cyber.webp" alt="Vitreo Launcher Cyberpunk HUD"
                                 class="split-phone" loading="lazy">
@@ -693,6 +430,10 @@
                         </div>
                     </div>
                     <div class="project-body">
+                        <div class="project-meta-row">
+                            <span class="project-domain" data-i18n="proj-vitreo-domain">Mobile · Android</span>
+                            <span>v0.10.14</span>
+                        </div>
                         <div class="project-head">
                             <h3 class="project-title">Vitreo Launcher</h3>
                             <span class="project-lang">Kotlin</span>
@@ -703,38 +444,37 @@
                             or analytics.
                         </p>
                         <div class="project-tags">
-                            <span class="chip chip-violet">Android 12+</span>
-                            <span class="chip">Kotlin</span>
-                            <span class="chip">No Telemetry</span>
+                            <span class="tag">Android 12+</span>
+                            <span class="tag">Kotlin</span>
+                            <span class="tag">Zero Telemetry</span>
                         </div>
                         <div class="project-links">
                             <a href="https://github.com/sPROFFEs/vitreo-launcher" target="_blank"
-                                rel="noopener noreferrer" class="project-link github" data-i18n="btn-github">GitHub</a>
+                                rel="noopener noreferrer" class="project-link"><span
+                                    data-i18n="btn-github">GitHub</span> ↗</a>
                             <a href="https://github.com/sPROFFEs/vitreo-launcher/releases" target="_blank"
-                                rel="noopener noreferrer" class="project-link live"
-                                data-i18n="btn-releases">Releases</a>
+                                rel="noopener noreferrer" class="project-link primary"><span
+                                    data-i18n="btn-releases">Releases</span> ↗</a>
                         </div>
                     </div>
                 </article>
 
                 <!-- 4. m365proxy -->
-                <article class="spotlight-card project-card reveal" data-category="ai web">
+                <article class="card project-card reveal" data-category="ai web">
                     <div class="project-media">
-                        <span class="project-domain-pill" data-i18n="proj-m365-domain">AI Gateway</span>
-                        <span class="project-meta-badge">v0.9.0</span>
-                        <div class="project-media-svg" aria-hidden="true">
-                            <div class="media-code-top">
-                                <span>127.0.0.1:1234/v1</span>
-                                <span>M365 Copilot Web</span>
+                        <div class="project-media-arch">
+                            <div class="arch-brand">
+                                <span class="tag">127.0.0.1:1234/v1</span>
+                                <span class="arch-category">M365 Copilot Web</span>
                             </div>
-                            <div class="media-code-snippet">
-                                $ m365proxy --profile sec-audit<br>
-                                route: deterministic · mode: workspace-ro<br>
-                                status: 200 OK · openai-compat ready
-                            </div>
+                            <div class="arch-flow" data-i18n="proj-m365-flow">Browser Auth → Named Profiles → Deterministic Routing → Local API</div>
                         </div>
                     </div>
                     <div class="project-body">
+                        <div class="project-meta-row">
+                            <span class="project-domain" data-i18n="proj-m365-domain">AI Gateway</span>
+                            <span>v0.9.0</span>
+                        </div>
                         <div class="project-head">
                             <h3 class="project-title">m365proxy</h3>
                             <span class="project-lang">JavaScript</span>
@@ -744,35 +484,33 @@
                             authentication, named profiles, deterministic routing, and workspace isolation modes.
                         </p>
                         <div class="project-tags">
-                            <span class="chip chip-mint">OpenAI API</span>
-                            <span class="chip">Browser Auth</span>
-                            <span class="chip">Agents</span>
+                            <span class="tag">OpenAI API</span>
+                            <span class="tag">Browser Auth</span>
+                            <span class="tag">Agents</span>
                         </div>
                         <div class="project-links">
                             <a href="https://github.com/sPROFFEs/m365proxy" target="_blank" rel="noopener noreferrer"
-                                class="project-link github" data-i18n="btn-github">GitHub</a>
+                                class="project-link primary"><span data-i18n="btn-github">GitHub</span> ↗</a>
                         </div>
                     </div>
                 </article>
 
                 <!-- 5. GPT-webProxy -->
-                <article class="spotlight-card project-card reveal" data-category="ai web">
+                <article class="card project-card reveal" data-category="ai web">
                     <div class="project-media">
-                        <span class="project-domain-pill" data-i18n="proj-gptproxy-domain">AI Gateway</span>
-                        <span class="project-meta-badge">v0.3.0</span>
-                        <div class="project-media-svg" aria-hidden="true">
-                            <div class="media-code-top">
-                                <span>chatgptproxy guided</span>
-                                <span>Root Confinement</span>
+                        <div class="project-media-arch">
+                            <div class="arch-brand">
+                                <span class="tag">/v1/chat/completions</span>
+                                <span class="arch-category">ChatGPT Web Gateway</span>
                             </div>
-                            <div class="media-code-snippet">
-                                [POLICY] mode=WORKSPACE_READ_ONLY<br>
-                                [TTL] session_supervised=true<br>
-                                [GATEWAY] /v1/chat/completions SSE
-                            </div>
+                            <div class="arch-flow" data-i18n="proj-gptproxy-flow">Session TTL → Root Confinement → Guarded Allowlist</div>
                         </div>
                     </div>
                     <div class="project-body">
+                        <div class="project-meta-row">
+                            <span class="project-domain" data-i18n="proj-gptproxy-domain">AI Gateway</span>
+                            <span>v0.3.0</span>
+                        </div>
                         <div class="project-head">
                             <h3 class="project-title">GPT-webProxy</h3>
                             <span class="project-lang">Python</span>
@@ -782,22 +520,20 @@
                             session TTL supervision, path root confinement, and guarded command allowlists.
                         </p>
                         <div class="project-tags">
-                            <span class="chip chip-mint">AI Proxy</span>
-                            <span class="chip">Sandboxed</span>
-                            <span class="chip">Python</span>
+                            <span class="tag">AI Proxy</span>
+                            <span class="tag">Sandboxed</span>
+                            <span class="tag">Python</span>
                         </div>
                         <div class="project-links">
                             <a href="https://github.com/sPROFFEs/GPT-webProxy" target="_blank" rel="noopener noreferrer"
-                                class="project-link github" data-i18n="btn-github">GitHub</a>
+                                class="project-link primary"><span data-i18n="btn-github">GitHub</span> ↗</a>
                         </div>
                     </div>
                 </article>
 
                 <!-- 6. Aoede -->
-                <article class="spotlight-card project-card reveal" data-category="web mobile">
+                <article class="card project-card reveal" data-category="web mobile">
                     <div class="project-media">
-                        <span class="project-domain-pill" data-i18n="proj-aoede-domain">Web &amp; Mobile</span>
-                        <span class="project-meta-badge">v1.3.1 · ★ 6</span>
                         <div class="project-media-split">
                             <img src="images/projects/aoede-desktop.webp" alt="Aoede Web UI" class="split-desktop"
                                 loading="lazy">
@@ -806,6 +542,10 @@
                         </div>
                     </div>
                     <div class="project-body">
+                        <div class="project-meta-row">
+                            <span class="project-domain" data-i18n="proj-aoede-domain">Web &amp; Mobile</span>
+                            <span>v1.3.1 · ★ 6</span>
+                        </div>
                         <div class="project-head">
                             <h3 class="project-title">Aoede</h3>
                             <span class="project-lang">Python · Android</span>
@@ -816,29 +556,37 @@
                             clients.
                         </p>
                         <div class="project-tags">
-                            <span class="chip chip-violet">FastAPI</span>
-                            <span class="chip">Android</span>
-                            <span class="chip">Docker</span>
+                            <span class="tag">FastAPI</span>
+                            <span class="tag">Android</span>
+                            <span class="tag">Docker</span>
                         </div>
                         <div class="project-links">
                             <a href="https://github.com/sPROFFEs/Aoede" target="_blank" rel="noopener noreferrer"
-                                class="project-link github" data-i18n="btn-github">GitHub</a>
+                                class="project-link"><span data-i18n="btn-github">GitHub</span> ↗</a>
                             <a href="https://github.com/sPROFFEs/Aoede/releases" target="_blank"
-                                rel="noopener noreferrer" class="project-link live"
-                                data-i18n="btn-releases">Releases</a>
+                                rel="noopener noreferrer" class="project-link primary"><span
+                                    data-i18n="btn-releases">Releases</span> ↗</a>
                         </div>
                     </div>
                 </article>
 
                 <!-- 7. StreamVault -->
-                <article class="spotlight-card project-card reveal" data-category="web mobile">
+                <article class="card project-card reveal" data-category="web mobile">
                     <div class="project-media">
-                        <span class="project-domain-pill" data-i18n="proj-streamvault-domain">Web &amp; Mobile</span>
-                        <span class="project-meta-badge">v1.0.3</span>
-                        <img src="images/projects/streamvault-mark.svg" alt="StreamVault mark" class="icon-center"
-                            loading="lazy">
+                        <div class="project-media-arch">
+                            <div class="arch-brand">
+                                <img src="images/projects/streamvault-mark.svg" alt="StreamVault" class="arch-icon"
+                                    loading="lazy">
+                                <span class="arch-category">Docker · Android 8.0+</span>
+                            </div>
+                            <div class="arch-flow" data-i18n="proj-streamvault-flow">Web &amp; TV Interface · Offline Sync · Node Federation</div>
+                        </div>
                     </div>
                     <div class="project-body">
+                        <div class="project-meta-row">
+                            <span class="project-domain" data-i18n="proj-streamvault-domain">Web &amp; Mobile</span>
+                            <span>v1.0.3</span>
+                        </div>
                         <div class="project-head">
                             <h3 class="project-title">StreamVault</h3>
                             <span class="project-lang">Python · Android</span>
@@ -849,29 +597,31 @@
                             federation.
                         </p>
                         <div class="project-tags">
-                            <span class="chip chip-violet">Android APK</span>
-                            <span class="chip">Federation</span>
-                            <span class="chip">Self-Hosted</span>
+                            <span class="tag">Android APK</span>
+                            <span class="tag">Federation</span>
+                            <span class="tag">Self-Hosted</span>
                         </div>
                         <div class="project-links">
                             <a href="https://github.com/sPROFFEs/StreamVault" target="_blank" rel="noopener noreferrer"
-                                class="project-link github" data-i18n="btn-github">GitHub</a>
+                                class="project-link"><span data-i18n="btn-github">GitHub</span> ↗</a>
                             <a href="https://github.com/sPROFFEs/StreamVault/releases" target="_blank"
-                                rel="noopener noreferrer" class="project-link live"
-                                data-i18n="btn-releases">Releases</a>
+                                rel="noopener noreferrer" class="project-link primary"><span
+                                    data-i18n="btn-releases">Releases</span> ↗</a>
                         </div>
                     </div>
                 </article>
 
                 <!-- 8. ClamAV-GUI -->
-                <article class="spotlight-card project-card reveal" data-category="sec">
+                <article class="card project-card reveal" data-category="sec">
                     <div class="project-media">
-                        <span class="project-domain-pill" data-i18n="proj-clamav-domain">Endpoint Security</span>
-                        <span class="project-meta-badge">v2.0.3 · ★ 24</span>
                         <img src="images/projects/clamav-dashboard.png" alt="ClamAV-GUI Dashboard" class="cover"
                             loading="lazy">
                     </div>
                     <div class="project-body">
+                        <div class="project-meta-row">
+                            <span class="project-domain" data-i18n="proj-clamav-domain">Endpoint Security</span>
+                            <span>v2.0.3 · ★ 24</span>
+                        </div>
                         <div class="project-head">
                             <h3 class="project-title">ClamAV-GUI</h3>
                             <span class="project-lang">C# · Avalonia</span>
@@ -882,29 +632,30 @@
                             controls.
                         </p>
                         <div class="project-tags">
-                            <span class="chip">C# / .NET</span>
-                            <span class="chip">Avalonia UI</span>
-                            <span class="chip">Cross-Platform</span>
+                            <span class="tag">C# / .NET</span>
+                            <span class="tag">Avalonia UI</span>
+                            <span class="tag">Cross-Platform</span>
                         </div>
                         <div class="project-links">
                             <a href="https://github.com/sPROFFEs/ClamAV-GUI" target="_blank" rel="noopener noreferrer"
-                                class="project-link github" data-i18n="btn-github">GitHub</a>
+                                class="project-link"><span data-i18n="btn-github">GitHub</span> ↗</a>
                             <a href="https://github.com/sPROFFEs/ClamAV-GUI/releases" target="_blank"
-                                rel="noopener noreferrer" class="project-link live"
-                                data-i18n="btn-releases">Releases</a>
+                                rel="noopener noreferrer" class="project-link primary"><span
+                                    data-i18n="btn-releases">Releases</span> ↗</a>
                         </div>
                     </div>
                 </article>
 
                 <!-- 9. GUEST -->
-                <article class="spotlight-card project-card reveal" data-category="sec web">
+                <article class="card project-card reveal" data-category="sec web">
                     <div class="project-media">
-                        <span class="project-domain-pill" data-i18n="proj-guest-domain">Network Security</span>
-                        <span class="project-meta-badge">WireGuard</span>
-                        <img src="images/projects/guest-ui.png" alt="GUEST Access Terminal" class="cover"
-                            loading="lazy">
+                        <img src="images/projects/guest-ui.png" alt="GUEST Access Panel" class="cover" loading="lazy">
                     </div>
                     <div class="project-body">
+                        <div class="project-meta-row">
+                            <span class="project-domain" data-i18n="proj-guest-domain">Network Security</span>
+                            <span>WireGuard · nftables</span>
+                        </div>
                         <div class="project-head">
                             <h3 class="project-title">GUEST</h3>
                             <span class="project-lang">FastAPI · Linux</span>
@@ -915,35 +666,33 @@
                             panel.
                         </p>
                         <div class="project-tags">
-                            <span class="chip chip-mint">WireGuard</span>
-                            <span class="chip">nftables</span>
-                            <span class="chip">Tor / ACLs</span>
+                            <span class="tag">WireGuard</span>
+                            <span class="tag">nftables</span>
+                            <span class="tag">Tor / ACLs</span>
                         </div>
                         <div class="project-links">
                             <a href="https://github.com/sPROFFEs/GUEST" target="_blank" rel="noopener noreferrer"
-                                class="project-link github" data-i18n="btn-github">GitHub</a>
+                                class="project-link primary"><span data-i18n="btn-github">GitHub</span> ↗</a>
                         </div>
                     </div>
                 </article>
 
                 <!-- 10. cve-parser -->
-                <article class="spotlight-card project-card reveal" data-category="sec web">
+                <article class="card project-card reveal" data-category="sec web">
                     <div class="project-media">
-                        <span class="project-domain-pill" data-i18n="proj-cve-domain">Vulnerability Research</span>
-                        <span class="project-meta-badge">CLI</span>
-                        <div class="project-media-svg" aria-hidden="true">
-                            <div class="media-code-top">
-                                <span>cve-parser</span>
-                                <span>NVD · CPE · ExploitDB</span>
+                        <div class="project-media-arch">
+                            <div class="arch-brand">
+                                <span class="tag">CLI · JSON / HTML</span>
+                                <span class="arch-category">NVD · CPE · ExploitDB</span>
                             </div>
-                            <div class="media-code-snippet">
-                                oracle:mysql:8.0.36 -&gt; CPE match<br>
-                                kubernetes:1.35 -&gt; ExploitDB check<br>
-                                export: results.json + report.html
-                            </div>
+                            <div class="arch-flow" data-i18n="proj-cve-flow">Target List → CPE Match → CVE Query → Verification Report</div>
                         </div>
                     </div>
                     <div class="project-body">
+                        <div class="project-meta-row">
+                            <span class="project-domain" data-i18n="proj-cve-domain">Vulnerability Research</span>
+                            <span>Go</span>
+                        </div>
                         <div class="project-head">
                             <h3 class="project-title">cve-parser</h3>
                             <span class="project-lang">Go</span>
@@ -954,26 +703,28 @@
                             triage reports.
                         </p>
                         <div class="project-tags">
-                            <span class="chip chip-cyan">Go</span>
-                            <span class="chip">NVD / CPE</span>
-                            <span class="chip">ExploitDB</span>
+                            <span class="tag">Go</span>
+                            <span class="tag">NVD / CPE</span>
+                            <span class="tag">ExploitDB</span>
                         </div>
                         <div class="project-links">
                             <a href="https://github.com/sPROFFEs/cve-parser" target="_blank" rel="noopener noreferrer"
-                                class="project-link github" data-i18n="btn-github">GitHub</a>
+                                class="project-link primary"><span data-i18n="btn-github">GitHub</span> ↗</a>
                         </div>
                     </div>
                 </article>
 
                 <!-- 11. mitmrouter -->
-                <article class="spotlight-card project-card reveal" data-category="sec">
+                <article class="card project-card reveal" data-category="sec">
                     <div class="project-media">
-                        <span class="project-domain-pill" data-i18n="proj-mitm-domain">IoT &amp; Traffic Analysis</span>
-                        <span class="project-meta-badge">SSL MITM</span>
                         <img src="images/projects/mitmrouter-arch.jpg" alt="mitmrouter network architecture"
                             class="cover" loading="lazy">
                     </div>
                     <div class="project-body">
+                        <div class="project-meta-row">
+                            <span class="project-domain" data-i18n="proj-mitm-domain">IoT &amp; Traffic Analysis</span>
+                            <span>SSL MITM</span>
+                        </div>
                         <div class="project-head">
                             <h3 class="project-title">mitmrouter</h3>
                             <span class="project-lang">Bash · Linux</span>
@@ -983,35 +734,33 @@
                             and analyze IoT device traffic and SSL/TLS flows via mitmproxy.
                         </p>
                         <div class="project-tags">
-                            <span class="chip">mitmproxy</span>
-                            <span class="chip">iptables</span>
-                            <span class="chip">IoT Labs</span>
+                            <span class="tag">mitmproxy</span>
+                            <span class="tag">iptables</span>
+                            <span class="tag">IoT Labs</span>
                         </div>
                         <div class="project-links">
                             <a href="https://github.com/sPROFFEs/mitmrouter" target="_blank" rel="noopener noreferrer"
-                                class="project-link github" data-i18n="btn-github">GitHub</a>
+                                class="project-link primary"><span data-i18n="btn-github">GitHub</span> ↗</a>
                         </div>
                     </div>
                 </article>
 
                 <!-- 12. LinuxMemMapper -->
-                <article class="spotlight-card project-card reveal" data-category="sec">
+                <article class="card project-card reveal" data-category="sec">
                     <div class="project-media">
-                        <span class="project-domain-pill" data-i18n="proj-lmm-domain">Linux Forensics</span>
-                        <span class="project-meta-badge">Volatility 2/3</span>
-                        <div class="project-media-svg" aria-hidden="true">
-                            <div class="media-code-top">
-                                <span>LinuxMemMapper</span>
-                                <span>DFIR · Kernel</span>
+                        <div class="project-media-arch">
+                            <div class="arch-brand">
+                                <span class="tag">DFIR · Kernel</span>
+                                <span class="arch-category">Volatility 2 &amp; 3</span>
                             </div>
-                            <div class="media-code-snippet">
-                                $ ./LLM.sh --target debian-kernel<br>
-                                [+] compiling dwarf symbols...<br>
-                                [+] profile ready for Volatility 3
-                            </div>
+                            <div class="arch-flow" data-i18n="proj-lmm-flow">Kernel Headers → DWARF Symbols → Memory Profile</div>
                         </div>
                     </div>
                     <div class="project-body">
+                        <div class="project-meta-row">
+                            <span class="project-domain" data-i18n="proj-lmm-domain">Linux Forensics</span>
+                            <span>C · Bash</span>
+                        </div>
                         <div class="project-head">
                             <h3 class="project-title">LinuxMemMapper</h3>
                             <span class="project-lang">C · Bash</span>
@@ -1021,13 +770,14 @@
                             and Volatility 3 across Debian and Ubuntu forensic workflows.
                         </p>
                         <div class="project-tags">
-                            <span class="chip">Forensics</span>
-                            <span class="chip">Volatility</span>
-                            <span class="chip">Kernel</span>
+                            <span class="tag">Forensics</span>
+                            <span class="tag">Volatility</span>
+                            <span class="tag">Kernel</span>
                         </div>
                         <div class="project-links">
                             <a href="https://github.com/sPROFFEs/LinuxMemMapper" target="_blank"
-                                rel="noopener noreferrer" class="project-link github" data-i18n="btn-github">GitHub</a>
+                                rel="noopener noreferrer" class="project-link primary"><span
+                                    data-i18n="btn-github">GitHub</span> ↗</a>
                         </div>
                     </div>
                 </article>
@@ -1035,11 +785,11 @@
 
             <!-- Additional Tools & Browser Extensions -->
             <div class="ecosystem-block reveal">
-                <h3 class="ecosystem-title" data-i18n="eco-title">Additional Tools &amp; Browser Extensions</h3>
+                <h3 class="ecosystem-title" data-i18n="eco-title">Additional Tools &amp; Extensions</h3>
                 <div class="ecosystem-grid">
-                    <article class="spotlight-card eco-card">
+                    <article class="card eco-card">
                         <div class="eco-head">
-                            <img src="images/coresecframe.png" alt="CoreSecFrame logo" loading="lazy">
+                            <img src="images/coresecframe.png" alt="CoreSecFrame" loading="lazy">
                             <h4>CoreSecFrame</h4>
                         </div>
                         <p data-i18n="eco-coresec-desc">
@@ -1050,9 +800,9 @@
                             rel="noopener noreferrer" class="eco-link" data-i18n="eco-open-repo">Repository →</a>
                     </article>
 
-                    <article class="spotlight-card eco-card">
+                    <article class="card eco-card">
                         <div class="eco-head">
-                            <img src="images/pyclickrecorder.png" alt="PyClicker icon" loading="lazy">
+                            <img src="images/pyclickrecorder.png" alt="PyClicker" loading="lazy">
                             <h4>PyClicker</h4>
                         </div>
                         <p data-i18n="eco-pyclicker-desc">
@@ -1062,9 +812,9 @@
                             class="eco-link" data-i18n="eco-open-site">Website →</a>
                     </article>
 
-                    <article class="spotlight-card eco-card">
+                    <article class="card eco-card">
                         <div class="eco-head">
-                            <img src="images/animedeskrice.jpg" alt="AnimeDeskRice preview" loading="lazy">
+                            <img src="images/animedeskrice.jpg" alt="AnimeDeskRice" loading="lazy">
                             <h4>AnimeDeskRice</h4>
                         </div>
                         <p data-i18n="eco-anime-desc">
@@ -1074,7 +824,7 @@
                             class="eco-link" data-i18n="eco-open-repo">Repository →</a>
                     </article>
 
-                    <article class="spotlight-card eco-card">
+                    <article class="card eco-card">
                         <div class="eco-head">
                             <img src="images/server-svgrepo-com.svg" alt="ProtonVPN Harvester" loading="lazy">
                             <h4>ProtonVPN Harvester</h4>
@@ -1086,7 +836,7 @@
                             rel="noopener noreferrer" class="eco-link" data-i18n="eco-open-addon">Mozilla Add-ons →</a>
                     </article>
 
-                    <article class="spotlight-card eco-card">
+                    <article class="card eco-card">
                         <div class="eco-head">
                             <img src="images/Workday-Emblem.png" alt="Workday Payslips Downloader" loading="lazy">
                             <h4>Workday Payslips</h4>
@@ -1103,61 +853,201 @@
         </div>
     </section>
 
+    <!-- About & Technical Stack -->
+    <section id="about" class="section section-subtle">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-kicker" data-i18n="about-kicker">Background &amp; Stack</span>
+                <h2 class="section-title" data-i18n="about-title">About</h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="card profile-summary reveal">
+                    <div class="profile-top">
+                        <div class="monogram" aria-hidden="true">JM</div>
+                        <div>
+                            <h3 class="profile-name">Julio Moreno</h3>
+                            <p class="profile-role" data-i18n="about-role">AI &amp; Cybersecurity Engineer · pr0ff3</p>
+                        </div>
+                    </div>
+
+                    <p class="about-bio" data-i18n="about-bio">
+                        I am Julio Moreno, a cybersecurity evaluator and software engineer working across AI engineering,
+                        web and mobile security, developer tooling, and self-hosted infrastructure. Rather than stopping
+                        at isolated scripts, I build complete cross-platform products—from native Android apps and
+                        desktop harnesses to intercepting browsers and network gateways.
+                    </p>
+
+                    <div class="highlights-list">
+                        <div class="highlight-row">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                                aria-hidden="true">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            </svg>
+                            <span data-i18n="about-h1">
+                                Offensive &amp; Web Application Security certified (INE eJPT &amp; eWPT), focused on
+                                practical vulnerability discovery and secure architecture.
+                            </span>
+                        </div>
+                        <div class="highlight-row">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                                aria-hidden="true">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                            </svg>
+                            <span data-i18n="about-h2">
+                                Agentic AI workflows, local LLM routing, MCP tool protocols, and deterministic
+                                OpenAI-compatible proxies with strict permission boundaries.
+                            </span>
+                        </div>
+                        <div class="highlight-row">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                                aria-hidden="true">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 6 2 12 8 18"></polyline>
+                            </svg>
+                            <span data-i18n="about-h3">
+                                End-to-end engineering across Go, Python, JavaScript/TypeScript, C#/.NET, and Kotlin
+                                with privacy and self-hosting at the core.
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stack-groups reveal">
+                    <div class="stack-box">
+                        <h3 data-i18n="stack-langs">Languages &amp; UI</h3>
+                        <div class="stack-pills">
+                            <span class="stack-pill">Go</span>
+                            <span class="stack-pill"><img src="images/python-svgrepo-com.svg" alt=""
+                                    loading="lazy">Python</span>
+                            <span class="stack-pill"><img src="images/javascript-svgrepo-com.svg" alt=""
+                                    loading="lazy">JS / TS</span>
+                            <span class="stack-pill">Kotlin · Android</span>
+                            <span class="stack-pill">C# · Avalonia</span>
+                            <span class="stack-pill">Bash · C</span>
+                        </div>
+                    </div>
+
+                    <div class="stack-box">
+                        <h3 data-i18n="stack-ai">AI &amp; Agentic Stack</h3>
+                        <div class="stack-pills">
+                            <span class="stack-pill">MCP</span>
+                            <span class="stack-pill">Claude Code</span>
+                            <span class="stack-pill">Codex CLI</span>
+                            <span class="stack-pill">OpenCode</span>
+                            <span class="stack-pill">Ollama · Local LLMs</span>
+                            <span class="stack-pill">OpenAI-Compat APIs</span>
+                        </div>
+                    </div>
+
+                    <div class="stack-box">
+                        <h3 data-i18n="stack-sec">Security &amp; Infrastructure</h3>
+                        <div class="stack-pills">
+                            <span class="stack-pill"><img
+                                    src="images/burpsuite-security-software-svgrepo-com.svg" alt=""
+                                    loading="lazy">Burp Suite</span>
+                            <span class="stack-pill"><img src="images/kalilinux-svgrepo-com.svg" class="mono-icon" alt=""
+                                    loading="lazy">Kali Linux</span>
+                            <span class="stack-pill"><img src="images/linux-svgrepo-com.svg" alt=""
+                                    loading="lazy">Linux</span>
+                            <span class="stack-pill"><img src="images/windows-174-svgrepo-com.svg" alt=""
+                                    loading="lazy">Windows</span>
+                            <span class="stack-pill">Docker · FastAPI</span>
+                            <span class="stack-pill">WireGuard · nftables</span>
+                            <span class="stack-pill"><img src="images/proxmox-svgrepo-com.svg" alt=""
+                                    loading="lazy">Proxmox</span>
+                            <span class="stack-pill"><img src="images/microsoft365-admin-svgrepo-com.svg" class="mono-icon" alt=""
+                                    loading="lazy">Active Directory</span>
+                        </div>
+                    </div>
+
+                    <div class="stack-box">
+                        <h3 data-i18n="stack-standards">Standards &amp; CTF Platforms</h3>
+                        <div class="stack-pills">
+                            <a class="stack-pill clickable" href="https://owasp.org/" target="_blank"
+                                rel="noopener noreferrer">OWASP Top 10 &amp; MASVS</a>
+                            <a class="stack-pill clickable" href="https://attack.mitre.org/" target="_blank"
+                                rel="noopener noreferrer"><img src="images/mittre.ico" alt="" loading="lazy">MITRE
+                                ATT&amp;CK</a>
+                            <a class="stack-pill clickable"
+                                href="https://www.iso.org/obp/ui/en/#iso:std:iso-iec:27001:ed-3:v1:en"
+                                target="_blank" rel="noopener noreferrer"><img src="images/iso.png" alt=""
+                                    loading="lazy">ISO/IEC 27001</a>
+                            <a class="stack-pill clickable"
+                                href="https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final" target="_blank"
+                                rel="noopener noreferrer"><img src="images/csfnist.svg" alt="" loading="lazy">NIST
+                                SP 800-53</a>
+                            <a class="stack-pill clickable" href="https://secureframe.com/hub/soc-2/what-is-soc-2"
+                                target="_blank" rel="noopener noreferrer"><img src="images/soc-svgrepo-com.svg" class="mono-icon" alt=""
+                                    loading="lazy">SOC 2</a>
+                            <a class="stack-pill clickable" href="https://app.hackthebox.com/profile/1792053"
+                                target="_blank" rel="noopener noreferrer"><img
+                                    src="images/hack-the-box-svgrepo-com.svg" alt="" loading="lazy">HackTheBox</a>
+                            <a class="stack-pill clickable" href="https://tryhackme.com/r/p/SdkSdk" target="_blank"
+                                rel="noopener noreferrer"><img src="images/tryhackme.png" alt=""
+                                    loading="lazy">TryHackMe</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Certifications Section -->
     <section id="certifications" class="section">
         <div class="container">
-            <div class="section-header centered reveal">
-                <span class="section-kicker" data-i18n="certs-kicker">Verified Credentials</span>
+            <div class="section-header reveal">
+                <span class="section-kicker" data-i18n="certs-kicker">Credentials</span>
                 <h2 class="section-title" data-i18n="certs-title">Certifications &amp; CTF Rankings</h2>
                 <p class="section-subtitle" data-i18n="certs-subtitle">
-                    Click any provider card to inspect certificates, badge details, and official verification links.
+                    Select any credential card to view the certificate and official verification link.
                 </p>
             </div>
 
             <div class="certs-grid">
-                <button type="button" class="spotlight-card cert-card reveal" onclick="showCertificates('ine')">
+                <button type="button" class="card cert-card reveal" onclick="showCertificates('ine')">
                     <div class="cert-icon-wrap">
                         <img src="images/ine_logo.png" alt="INE Security" loading="lazy">
                     </div>
                     <h3>INE Security</h3>
                     <span class="cert-sub" data-i18n="cert-ine-sub">eWPT · eJPT</span>
-                    <span class="cert-action" data-i18n="certs-click-hint">Inspect credentials →</span>
+                    <span class="cert-action" data-i18n="certs-click-hint">View credential →</span>
                 </button>
 
-                <button type="button" class="spotlight-card cert-card reveal" onclick="showCertificates('HTB')">
+                <button type="button" class="card cert-card reveal" onclick="showCertificates('HTB')">
                     <div class="cert-icon-wrap">
                         <img src="images/hackthebox.png" alt="HackTheBox" loading="lazy">
                     </div>
                     <h3>HackTheBox</h3>
                     <span class="cert-sub" data-i18n="cert-htb-sub">181st / 8,130 Teams</span>
-                    <span class="cert-action" data-i18n="certs-click-hint">Inspect credentials →</span>
+                    <span class="cert-action" data-i18n="certs-click-hint">View credential →</span>
                 </button>
 
-                <button type="button" class="spotlight-card cert-card reveal" onclick="showCertificates('google')">
+                <button type="button" class="card cert-card reveal" onclick="showCertificates('google')">
                     <div class="cert-icon-wrap">
                         <img src="images/google-color-svgrepo-com.svg" alt="Google Cloud" loading="lazy">
                     </div>
                     <h3>Google Cloud</h3>
                     <span class="cert-sub" data-i18n="cert-gcp-sub">6 Security &amp; Cloud Badges</span>
-                    <span class="cert-action" data-i18n="certs-click-hint">Inspect credentials →</span>
+                    <span class="cert-action" data-i18n="certs-click-hint">View credential →</span>
                 </button>
 
-                <button type="button" class="spotlight-card cert-card reveal" onclick="showCertificates('THM')">
+                <button type="button" class="card cert-card reveal" onclick="showCertificates('THM')">
                     <div class="cert-icon-wrap">
                         <img src="images/tryhackme.png" alt="TryHackMe" loading="lazy">
                     </div>
                     <h3>TryHackMe</h3>
                     <span class="cert-sub" data-i18n="cert-thm-sub">Advent of Cyber</span>
-                    <span class="cert-action" data-i18n="certs-click-hint">Inspect credentials →</span>
+                    <span class="cert-action" data-i18n="certs-click-hint">View credential →</span>
                 </button>
 
-                <button type="button" class="spotlight-card cert-card reveal" onclick="showCertificates('udemy')">
+                <button type="button" class="card cert-card reveal" onclick="showCertificates('udemy')">
                     <div class="cert-icon-wrap">
                         <img src="images/udemy-icon-svgrepo-com.svg" alt="Udemy" loading="lazy">
                     </div>
                     <h3>Udemy</h3>
                     <span class="cert-sub" data-i18n="cert-udemy-sub">Ethical Hacking Tracks</span>
-                    <span class="cert-action" data-i18n="certs-click-hint">Inspect credentials →</span>
+                    <span class="cert-action" data-i18n="certs-click-hint">View credential →</span>
                 </button>
             </div>
         </div>
@@ -1193,11 +1083,11 @@
     </div>
 
     <!-- Contact Section -->
-    <section id="contact" class="section section-alt">
+    <section id="contact" class="section section-subtle">
         <div class="container">
             <div class="section-header reveal">
-                <span class="section-kicker" data-i18n="contact-kicker">Let's Connect</span>
-                <h2 class="section-title" data-i18n="contact-title">Contact &amp; Collaboration</h2>
+                <span class="section-kicker" data-i18n="contact-kicker">Contact</span>
+                <h2 class="section-title" data-i18n="contact-title">Get in Touch</h2>
                 <p class="section-subtitle" data-i18n="contact-subtitle">
                     Available for AI engineering, web &amp; mobile application security assessments, and open-source
                     security tooling.
@@ -1206,10 +1096,10 @@
 
             <div class="contact-grid">
                 <div class="contact-cards reveal">
-                    <div class="spotlight-card contact-card">
+                    <div class="card contact-card">
                         <div class="contact-card-left">
                             <div class="contact-icon" aria-hidden="true">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
                                     <path
                                         d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
                                     </path>
@@ -1217,7 +1107,7 @@
                                 </svg>
                             </div>
                             <div>
-                                <div class="contact-label" data-i18n="contact-email-label">Direct Email</div>
+                                <div class="contact-label" data-i18n="contact-email-label">Email</div>
                                 <a href="mailto:sdksdk.thimble195@aleeas.com"
                                     class="contact-value">sdksdk.thimble195@aleeas.com</a>
                             </div>
@@ -1226,10 +1116,10 @@
                             data-email="sdksdk.thimble195@aleeas.com" data-i18n="contact-copy">Copy</button>
                     </div>
 
-                    <div class="spotlight-card contact-card">
+                    <div class="card contact-card">
                         <div class="contact-card-left">
                             <div class="contact-icon" aria-hidden="true">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
                                     <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
                                     <circle cx="12" cy="10" r="3"></circle>
                                 </svg>
@@ -1279,19 +1169,13 @@
                     </div>
                 </div>
 
-                <div class="spotlight-card engagement-card reveal">
+                <div class="card engagement-card reveal">
                     <div>
-                        <div class="engagement-status">
-                            <span class="hero-eyebrow-pulse" aria-hidden="true"></span>
-                            <span data-i18n="engage-status">Open to engineering &amp; security engagements</span>
-                        </div>
-                        <h3 style="margin-top: 0.9rem; font-size: 1.45rem;" data-i18n="engage-title">
-                            How we can work together
-                        </h3>
-                        <p style="margin-top: 0.6rem; color: var(--text-secondary); font-size: 0.94rem;"
-                            data-i18n="engage-desc">
-                            Whether you need offensive testing for web/mobile platforms or custom AI developer tooling
-                            with strict security boundaries:
+                        <span class="engagement-kicker" data-i18n="engage-status">Collaboration Scope</span>
+                        <h3 data-i18n="engage-title">How we can work together</h3>
+                        <p data-i18n="engage-desc">
+                            Whether you need offensive testing for web and mobile platforms or custom AI developer
+                            tooling with strict security boundaries:
                         </p>
                     </div>
 
@@ -1307,7 +1191,7 @@
 
                     <div>
                         <a href="mailto:sdksdk.thimble195@aleeas.com" class="btn btn-primary" style="width: 100%;"
-                            data-i18n="engage-cta">Send an Email</a>
+                            data-i18n="engage-cta">Send Email</a>
                     </div>
                 </div>
             </div>
@@ -1318,7 +1202,7 @@
     <footer class="footer">
         <div class="container footer-inner">
             <p>
-                &copy; <span id="currentYear"></span> <strong>pr0ff3</strong> · Julio Moreno.
+                &copy; <span id="currentYear"></span> <strong>Julio Moreno</strong> (pr0ff3).
                 <span data-i18n="footer-rights">All rights reserved.</span>
             </p>
             <div class="footer-links">
@@ -1333,7 +1217,6 @@
     <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
     <script src="js/translations-js.js"></script>
-    <script src="js/matrix-js.js"></script>
     <script src="js/pop_modal.js"></script>
     <script src="js/main-js.js"></script>
 </body>

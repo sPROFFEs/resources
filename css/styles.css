@@ -770,6 +770,14 @@ button {
     color: var(--text-muted);
 }
 
+.project-snapshot {
+    margin-top: 0.75rem;
+}
+
+.projects-more {
+    margin-top: 1.5rem;
+}
+
 /* Projects Grid */
 .projects-grid {
     display: grid;
@@ -911,6 +919,7 @@ button {
 
 .project-head {
     display: flex;
+    flex-wrap: wrap;
     align-items: baseline;
     justify-content: space-between;
     gap: 0.5rem;
@@ -942,6 +951,7 @@ button {
 
 .project-links {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: 1rem;
     padding-top: 0.75rem;
@@ -1542,6 +1552,8 @@ button {
 
 .footer-links {
     display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     align-items: center;
     gap: 1.25rem;
 }

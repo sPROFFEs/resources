@@ -1,6 +1,6 @@
 const translations = {
     en: {
-        "projects-snapshot": "GitHub snapshot · 30 Dec 2026",
+        "projects-snapshot": "GitHub snapshot · 31 Dec 2026",
         "proj-polymorph-domain": "Packet analysis · Fork",
         "proj-polymorph-desc": "Qt Widgets desktop modernization of Santiago Hernández Ramos’s Polymorph. Inspect captures, correlate packet fields and conversations, create protocol definitions and test edits on working copies. Includes cancellable imports and offline guides.",
         "proj-rf-domain": "RF / SDR · Adaptation",
@@ -88,7 +88,7 @@ const translations = {
         "proj-dorkquery-flow": "Visual Builder · 27+ Presets · GHDB / DorkHub",
         "proj-dorkquery-desc": "Visual OSINT query studio with drag-and-drop operators, audit presets, query import, undo/redo and multi-engine search. Explore 7,944 GHDB queries or the combined 900,000+ DorkHub/GHDB dataset.",
         "proj-vitreo-domain": "Mobile · Android",
-        "proj-vitreo-desc": "Privacy-first Android 12+ Kotlin launcher with iOS-inspired glass, Classic and Cyberpunk themes, widgets, an optional multilingual keyboard, Control Center and customizable lock screen. No accounts, ads or analytics.",
+        "proj-vitreo-desc": "Privacy-first Android 12+ Kotlin launcher with iOS-inspired glass, Classic and Cyberpunk themes, widgets, Control Center and a refined lock screen. Optional offline keyboard with 250 languages and 54 built-in dictionaries; no accounts, ads or analytics.",
         "proj-m365-domain": "AI Gateway",
         "proj-m365-flow": "Browser Auth → Named Profiles → Deterministic Routing → Local API",
         "proj-m365-desc": "Unofficial local OpenAI-compatible gateway for Microsoft 365 Copilot Web, with browser authentication, named profiles, deterministic routing, diagnostics and optional workspace access. Not a Microsoft API.",
@@ -184,7 +184,7 @@ const translations = {
     },
 
     es: {
-        "projects-snapshot": "GitHub actualizado · 30 dic 2026",
+        "projects-snapshot": "GitHub actualizado · 31 dic 2026",
         "proj-polymorph-domain": "Análisis de paquetes · Fork",
         "proj-polymorph-desc": "Modernización de escritorio con Qt Widgets de Polymorph, de Santiago Hernández Ramos. Inspecciona capturas, correlaciona campos y conversaciones, define protocolos y prueba cambios en copias de trabajo. Importaciones cancelables y guías offline.",
         "proj-rf-domain": "RF / SDR · Adaptación",
@@ -272,7 +272,7 @@ const translations = {
         "proj-dorkquery-flow": "Editor visual · 27+ plantillas · GHDB / DorkHub",
         "proj-dorkquery-desc": "Estudio visual de consultas OSINT con operadores arrastrables, plantillas de auditoría, importación de consultas, deshacer/rehacer y búsqueda multimotor. Explora 7.944 consultas GHDB o las más de 900.000 de DorkHub/GHDB.",
         "proj-vitreo-domain": "Mobile · Android",
-        "proj-vitreo-desc": "Launcher Kotlin para Android 12+ centrado en privacidad, con temas glass inspirado en iOS, Classic y Cyberpunk, widgets, teclado multilingüe opcional, Control Center y pantalla de bloqueo configurable. Sin cuentas, publicidad ni analítica.",
+        "proj-vitreo-desc": "Launcher Kotlin para Android 12+ centrado en privacidad, con glass inspirado en iOS, Classic y Cyberpunk, widgets, Control Center y pantalla de bloqueo mejorada. Teclado offline opcional con 250 idiomas y 54 diccionarios integrados; sin cuentas, publicidad ni analítica.",
         "proj-m365-domain": "Gateway IA",
         "proj-m365-flow": "Auth Navegador → Perfiles → Routing Determinista → API Local",
         "proj-m365-desc": "Pasarela local no oficial compatible con OpenAI para Microsoft 365 Copilot Web, con autenticación por navegador, perfiles, enrutamiento determinista, diagnósticos y acceso opcional al espacio de trabajo. No es una API de Microsoft.",
@@ -368,7 +368,7 @@ const translations = {
     },
 
     de: {
-        "projects-snapshot": "GitHub-Stand · 30. Dez. 2026",
+        "projects-snapshot": "GitHub-Stand · 31. Dez. 2026",
         "proj-polymorph-domain": "Paketanalyse · Fork",
         "proj-polymorph-desc": "Qt-Widgets-Desktopmodernisierung von Polymorph (Santiago Hernández Ramos). Mitschnitte untersuchen, Paketfelder und Verbindungen korrelieren, Protokolle definieren und Änderungen an Arbeitskopien testen. Mit abbrechbaren Importen und Offline-Hilfe.",
         "proj-rf-domain": "RF / SDR · Adaption",
@@ -456,7 +456,7 @@ const translations = {
         "proj-dorkquery-flow": "Visueller Editor · 27+ Vorlagen · GHDB / DorkHub",
         "proj-dorkquery-desc": "Visuelles OSINT-Abfragestudio mit Drag-and-drop-Operatoren, Auditvorlagen, Abfrageimport, Undo/Redo und mehreren Suchmaschinen. Mit 7.944 GHDB-Abfragen oder dem kombinierten DorkHub/GHDB-Datensatz mit über 900.000 Einträgen.",
         "proj-vitreo-domain": "Mobile · Android",
-        "proj-vitreo-desc": "Datenschutzorientierter Kotlin-Launcher für Android 12+ mit iOS-inspiriertem Glass-, Classic- und Cyberpunk-Design, Widgets, optionaler mehrsprachiger Tastatur, Control Center und anpassbarem Sperrbildschirm. Ohne Konten, Werbung oder Analytik.",
+        "proj-vitreo-desc": "Datenschutzorientierter Kotlin-Launcher für Android 12+ mit iOS-inspiriertem Glass-, Classic- und Cyberpunk-Design, Widgets, Control Center und verbessertem Sperrbildschirm. Optionale Offline-Tastatur mit 250 Sprachen und 54 Wörterbüchern; ohne Konten, Werbung oder Analytik.",
         "proj-m365-domain": "KI-Gateway",
         "proj-m365-flow": "Browser-Auth → Profile → Deterministisches Routing → Lokale API",
         "proj-m365-desc": "Inoffizielles lokales OpenAI-kompatibles Gateway für Microsoft 365 Copilot Web mit Browser-Authentifizierung, Profilen, deterministischem Routing, Diagnose und optionalem Workspace-Zugriff. Keine Microsoft-API.",
@@ -552,7 +552,7 @@ const translations = {
     },
 
     fr: {
-        "projects-snapshot": "État GitHub · 30 déc. 2026",
+        "projects-snapshot": "État GitHub · 31 déc. 2026",
         "proj-polymorph-domain": "Analyse de paquets · Fork",
         "proj-polymorph-desc": "Modernisation de Polymorph (Santiago Hernández Ramos) avec Qt Widgets. Inspecter les captures, corréler champs et conversations, définir des protocoles et tester les modifications sur des copies de travail. Imports annulables et guides hors ligne.",
         "proj-rf-domain": "RF / SDR · Adaptation",
@@ -640,7 +640,7 @@ const translations = {
         "proj-dorkquery-flow": "Éditeur visuel · 27+ modèles · GHDB / DorkHub",
         "proj-dorkquery-desc": "Studio visuel de requêtes OSINT avec opérateurs glisser-déposer, modèles d'audit, import, annulation/rétablissement et recherche multi-moteurs. Explorez 7 944 requêtes GHDB ou plus de 900 000 entrées DorkHub/GHDB.",
         "proj-vitreo-domain": "Mobile · Android",
-        "proj-vitreo-desc": "Launcher Kotlin pour Android 12+, axé sur la confidentialité : thèmes glass inspiré d'iOS, Classic et Cyberpunk, widgets, clavier multilingue facultatif, Centre de contrôle et écran de verrouillage personnalisable. Sans compte, publicité ni analytique.",
+        "proj-vitreo-desc": "Launcher Kotlin pour Android 12+ axé sur la confidentialité : thèmes glass inspiré d’iOS, Classic et Cyberpunk, widgets, Centre de contrôle et écran de verrouillage amélioré. Clavier hors ligne facultatif avec 250 langues et 54 dictionnaires intégrés ; sans compte, publicité ni analytique.",
         "proj-m365-domain": "Passerelle IA",
         "proj-m365-flow": "Auth Navigateur → Profils → Routage Déterministe → API Locale",
         "proj-m365-desc": "Passerelle locale non officielle compatible OpenAI pour Microsoft 365 Copilot Web, avec authentification navigateur, profils, routage déterministe, diagnostic et accès facultatif à l'espace de travail. Ce n'est pas une API Microsoft.",

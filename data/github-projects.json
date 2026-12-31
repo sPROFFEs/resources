@@ -11,7 +11,7 @@
       "version_source": "release"
     },
     "ClamAV-GUI": {
-      "stars": 30,
+      "stars": 31,
       "version": "v2.0.8",
       "version_source": "release"
     },
@@ -87,10 +87,10 @@
     },
     "vitreo-launcher": {
       "stars": 22,
-      "version": "v1.0.1",
+      "version": "v1.0.2",
       "version_source": "release"
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-31T11:51:25Z"
+  "updated_at": "2026-12-31T19:51:15Z"
 }

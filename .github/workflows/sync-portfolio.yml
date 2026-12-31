@@ -1,0 +1,51 @@
+name: Sync portfolio GitHub metadata
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/sync-portfolio.yml'
+      - 'scripts/sync_github.py'
+      - 'scripts/test_sync_github.py'
+      - 'scripts/test_github_sync_js.cjs'
+      - 'js/github-sync.js'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: portfolio-metadata
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.repository == 'sPROFFEs/resources'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Test synchronization
+        run: python3 -m unittest discover -s scripts -p 'test_sync_github.py' -v
+      - name: Test frontend metadata
+        run: node scripts/test_github_sync_js.cjs
+      - name: Fetch public repository metadata
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/sync_github.py
+      - name: Commit only when metadata changes
+        run: |
+          git add -- data/github-projects.json
+          if git diff --cached --quiet; then
+            echo "No metadata changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: sync portfolio GitHub metadata"
+          git push origin HEAD:main

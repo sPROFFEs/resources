@@ -1,0 +1,96 @@
+{
+  "projects": {
+    "AnimeDeskRice": {
+      "stars": 1,
+      "version": null,
+      "version_source": null
+    },
+    "Aoede": {
+      "stars": 7,
+      "version": "v1.4.3",
+      "version_source": "release"
+    },
+    "ClamAV-GUI": {
+      "stars": 30,
+      "version": "v2.0.8",
+      "version_source": "release"
+    },
+    "DorkQuery": {
+      "stars": 12,
+      "version": null,
+      "version_source": null
+    },
+    "GUEST": {
+      "stars": 0,
+      "version": null,
+      "version_source": null
+    },
+    "GreyTab": {
+      "stars": 3,
+      "version": "v0.9.0",
+      "version_source": "release"
+    },
+    "LinuxMemMapper": {
+      "stars": 1,
+      "version": null,
+      "version_source": null
+    },
+    "Nexcloud-cloudflared": {
+      "stars": 0,
+      "version": "v35.1.1-cf1",
+      "version_source": "release"
+    },
+    "PrAImate": {
+      "stars": 1,
+      "version": "v1.3.18",
+      "version_source": "release"
+    },
+    "StreamVault": {
+      "stars": 0,
+      "version": "v1.1.0",
+      "version_source": "release"
+    },
+    "backyard-monsters-refitted-webplayer": {
+      "stars": 0,
+      "version": null,
+      "version_source": null
+    },
+    "cve-parser": {
+      "stars": 0,
+      "version": "v1.0.10",
+      "version_source": "release"
+    },
+    "m365proxy": {
+      "stars": 3,
+      "version": "v0.9.0",
+      "version_source": "manual"
+    },
+    "mayhem-portapack-enchanced": {
+      "stars": 0,
+      "version": "v0.3.0-h2-alpha",
+      "version_source": "prerelease"
+    },
+    "mitmrouter": {
+      "stars": 1,
+      "version": null,
+      "version_source": null
+    },
+    "polymorph-studio": {
+      "stars": 0,
+      "version": "v2.2.2",
+      "version_source": "release"
+    },
+    "sproffes.github.io": {
+      "stars": 2,
+      "version": null,
+      "version_source": null
+    },
+    "vitreo-launcher": {
+      "stars": 22,
+      "version": "v1.0.1",
+      "version_source": "release"
+    }
+  },
+  "schema_version": 1,
+  "updated_at": "2026-12-31T11:51:25Z"
+}

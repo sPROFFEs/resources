@@ -87,10 +87,10 @@
     },
     "vitreo-launcher": {
       "stars": 23,
-      "version": "v1.0.2",
+      "version": "v1.0.3",
       "version_source": "release"
     }
   },
   "schema_version": 1,
-  "updated_at": "2027-01-01T19:52:32Z"
+  "updated_at": "2027-01-02T06:14:54Z"
 }
